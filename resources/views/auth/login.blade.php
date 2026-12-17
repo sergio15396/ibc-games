@@ -3,6 +3,9 @@
     <!-- Session Status -->
     <x-auth-session-status class="mb-4" :status="session('status')" />
 
+    <!-- Cuenta de demostración -->
+    <p class="mb-4 text-sm text-center text-gray-600">¿Solo quieres probarla? Entra con <strong>admin@admin.com</strong> / <strong>admin</strong></p>
+
     <form method="POST" action="{{ route('login') }}">
         @csrf
 

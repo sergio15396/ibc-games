@@ -15,8 +15,8 @@ class DatabaseSeeder extends Seeder
     {
         // Cuenta de demostración para probar las valoraciones en la demo pública
         $demo = User::query()->updateOrCreate(
-            ['email' => 'demo@ibcgames.test'],
-            ['name' => 'Demo', 'password' => bcrypt('demo1234'), 'email_verified_at' => now()],
+            ['email' => 'admin@admin.com'],
+            ['name' => 'Admin', 'password' => bcrypt('admin'), 'email_verified_at' => now()],
         );
 
         if (\App\Models\Game::query()->exists()) {

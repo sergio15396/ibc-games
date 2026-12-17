@@ -51,7 +51,7 @@ class CatalogTest extends TestCase
         $this->seed(DatabaseSeeder::class);
 
         $this->assertSame($games, Game::count());
-        $this->assertSame(1, User::where('email', 'demo@ibcgames.test')->count());
+        $this->assertSame(1, User::where('email', 'admin@admin.com')->count());
     }
 
     public function test_profile_page_renders_with_navigation(): void
