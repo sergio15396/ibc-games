@@ -2,7 +2,7 @@
 
 Catálogo web de videojuegos organizado por categorías, con ficha de cada juego, tráiler y valoraciones de los usuarios registrados.
 
-**Demo:** próximamente en Render
+**Demo:** https://ibc-games.onrender.com
 
 > Para valorar juegos sin registrarte, entra con **demo@ibcgames.test** / **demo1234**.
 
