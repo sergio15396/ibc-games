@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: ibc-games
+    runtime: docker
+    plan: free
+    healthCheckPath: /up
+    autoDeploy: true

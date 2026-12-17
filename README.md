@@ -2,7 +2,7 @@
 
 Catálogo web de videojuegos organizado por categorías, con ficha de cada juego, tráiler y valoraciones de los usuarios registrados.
 
-**Demo:** próximamente en Laravel Cloud
+**Demo:** próximamente en Render
 
 > Para valorar juegos sin registrarte, entra con **demo@ibcgames.test** / **demo1234**.
 
@@ -37,11 +37,11 @@ Abre http://localhost:8000.
 php artisan test
 ```
 
-## Despliegue en Laravel Cloud
+## Despliegue
 
-1. **New application** → conecta este repositorio (rama `main`) y añade una base de datos.
-2. **Build commands:** `composer install --no-dev --optimize-autoloader` y `npm ci && npm run build`.
-3. **Deploy commands:** `php artisan migrate --force` y `php artisan db:seed --force` (el seeder es idempotente).
+El repo incluye `Dockerfile` y `render.yaml`: en Render, **New → Blueprint** con este repositorio (plan gratuito). El contenedor usa SQLite y, al arrancar (`docker/start.sh`), ejecuta las migraciones y el seeder de demostración, así que los datos vuelven al estado inicial cada vez que el servicio se reinicia o se duerme por inactividad.
+
+> En el plan gratuito, la primera carga tras un rato sin visitas puede tardar unos 30-50 segundos.
 
 ## Autor
 
